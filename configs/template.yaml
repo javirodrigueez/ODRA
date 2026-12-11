@@ -1,0 +1,55 @@
+therapist:
+  seed: # optional integer generation seed
+  type: 
+  model_id: 
+  base_url:
+  system_prompt_path: # optional path for agent_simulation therapist system prompt
+  ft_system_prompt_path: # optional path for local/ChatML agent_simulation therapist system prompt
+  user_instruction: false # optional: rewrite last user message with strict reasoning/utterance instruction
+  length_restriction: false # optional: add the under-70-words constraint to strict therapist instructions
+  max_model_len: # alias for max completion tokens
+  temperature:
+  top_p:
+  presence_penalty:
+  repetition_penalty:
+  max_tokens:
+
+patient:
+  seed: # optional integer generation seed
+  type: 
+  model_id:
+  base_url:
+  max_model_len: # alias for max completion tokens
+  system_prompt_path: # optional path for agent_simulation patient utterance system prompt
+  prompt_variant:
+  cactus: false # optional: use cactus patient utterance prompts in agent_simulation
+  temperature:
+  top_p:
+  presence_penalty:
+  repetition_penalty:
+  max_tokens:
+  profiles:
+
+topic_exploration:
+  patient_classifier_path:
+  patient_wikipedia_dir:
+
+env:
+  action_seed: # optional integer; sampling streams are derived per profile idx
+  max_turns:
+  min_turns:
+  output_dir:
+  verbose:
+  resume_file:
+  resistance:
+  disable_tib:
+  resistance_handling:
+  long_session_turn_threshold:
+  resistance_prediction_clip_initial_turns:
+  resistance_prediction_clip_initial_min_delta:
+  resistance_prediction_clip_initial_max_delta:
+  resistance_prediction_clip_later_min_delta:
+  resistance_prediction_clip_later_max_delta:
+  patient_resistance_update_min_delta:
+  patient_resistance_update_max_delta:
+  moderate_emotional_recovery_rate:
